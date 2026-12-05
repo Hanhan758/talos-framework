@@ -27,6 +27,9 @@ minimal-talos/
 ├── 02-Insights/           ← Original thinking
 ├── 03-Materials/          ← External content
 ├── 04-Projects/           ← Active projects
+│   └── example-project/
+│       ├── state.md       ← Minimal focus, decisions & next action
+│       └── verification.md← L1-L4 evidence & handoff checklist
 └── 05-Archive/            ← Completed content
 ```
 
