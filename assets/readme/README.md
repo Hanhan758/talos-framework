@@ -4,6 +4,7 @@
 
 | 图片 | 展示内容 | 可编辑文件 |
 |---|---|---|
+| [TALOS v0.6 系统架构全景图](talos-v0.6-architecture.png) | 多宿主解耦、跨 AI 提议闭环与 L1–L4 验证证据模型（2026-12-05） | PNG (3200×2020) |
 | [TALOS 概览](talos-overview.png) | 定位、已发布框架、当前网站与宣传资料数量 | [SVG](talos-overview.svg) |
 | [首版范围](talos-first-release.png) | 资料、共同基础、三类建设流程与长期方向 | [SVG](talos-first-release.svg) |
 
