@@ -43,7 +43,7 @@ TALOS 以资料、任务和协作规则为共同基础；资料库框架包以�
 
 ## 论文与版本
 
-- [Framework v0.6 中文正式版](whitepaper/TALOS_Manifesto_v0.6.md)（新增多宿主解耦、跨 AI 提议闭环与 L1–L4 验证证据模型）
+- [Framework v0.6 中文正式版](whitepaper/TALOS_Manifesto_v0.6.md) · [English v0.6](whitepaper/TALOS_Manifesto_v0.6_EN.md) · [v0.6 架构图](assets/readme/talos-v0.6-architecture.png)
 - [Framework v0.5 中文正式版](whitepaper/TALOS_Manifesto_v0.5.md) · [English v0.5](whitepaper/TALOS_Manifesto_v0.5_EN.md) · [版本说明](RELEASE_NOTES_v0.5.md)
 - [v0.5 中文 PDF](whitepaper/TALOS_Manifesto_v0.5.pdf) · [English PDF](whitepaper/TALOS_Manifesto_v0.5_EN.pdf)
 - [v0.4 已发表论文](whitepaper/TALOS_Manifesto_v0.4.md) · [PDF](whitepaper/TALOS_Manifesto_v0.4.pdf) · [既有 DOI](https://doi.org/10.5281/zenodo.20567444)
