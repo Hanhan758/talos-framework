@@ -296,8 +296,13 @@ html.render-ready #static-fallback {
 }
 
 #interaction-hint {
+  display: none;
   left: 50%;
   transform: translateX(-50%);
+}
+
+html.render-ready #interaction-hint {
+  display: block;
 }
 
 #interaction-hint span {
