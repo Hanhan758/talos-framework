@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TALOS" width="100" height="100" viewBox="0 0 100 100">
+  <title>TALOS</title>
+  <desc>环 · 独立图形</desc>
+  <path id="ring" fill="#252620" d="M1.010205 40A50 50 0 1 1 60 98.989795V60H64A20 20 0 0 0 84 40ZM1.010205 60H40V98.989795A50 50 0 0 1 1.010205 60Z"/>
+</svg>

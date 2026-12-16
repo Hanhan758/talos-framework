@@ -190,34 +190,6 @@ html.render-ready #static-fallback {
   }
 }
 
-.identity-orb {
-  position: relative;
-  flex: 0 0 auto;
-  width: 24px;
-  height: 24px;
-  border: 1px solid rgb(255 255 255 / 54%);
-  border-radius: 50%;
-  background: radial-gradient(circle at 34% 28%, var(--apple-white) 0 7%, var(--talos-blue) 12%, rgb(11 11 12 / 88%) 63%);
-  box-shadow: 0 0 20px rgb(118 176 250 / 18%);
-}
-
-.identity-orb::before,
-.identity-orb i {
-  content: "";
-  position: absolute;
-  border: 1px solid rgb(255 255 255 / 23%);
-  border-radius: 50%;
-}
-
-.identity-orb::before {
-  inset: 5px;
-}
-
-.identity-orb i {
-  inset: 9px;
-  border-color: var(--talos-yellow);
-}
-
 #info .eyebrow {
   margin: 0 0 6px;
   color: rgb(255 255 255 / 62%);
@@ -2546,22 +2518,10 @@ body,
   gap: 16px;
 }
 
-.identity-orb {
+.identity-symbol {
   width: 48px;
   height: 48px;
-  border-width: 1.5px;
-  box-shadow:
-    0 0 0 5px rgb(11 11 12 / 16%),
-    0 0 34px rgb(118 176 250 / 30%);
-}
-
-.identity-orb::before {
-  inset: 10px;
-}
-
-.identity-orb i {
-  inset: 19px;
-  border-width: 1.5px;
+  flex: none;
 }
 
 #info .eyebrow {
@@ -2627,17 +2587,10 @@ body,
 }
 
 @media (max-width: 920px) {
-  .identity-orb {
+  .identity-symbol {
     width: 44px;
     height: 44px;
-  }
-
-  .identity-orb::before {
-    inset: 9px;
-  }
-
-  .identity-orb i {
-    inset: 17px;
+    flex: none;
   }
 
   #info .eyebrow {
@@ -2677,17 +2630,10 @@ body,
     gap: 12px;
   }
 
-  .identity-orb {
+  .identity-symbol {
     width: 38px;
     height: 38px;
-  }
-
-  .identity-orb::before {
-    inset: 8px;
-  }
-
-  .identity-orb i {
-    inset: 15px;
+    flex: none;
   }
 
   #info .eyebrow {

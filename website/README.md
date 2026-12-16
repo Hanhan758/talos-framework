@@ -2,7 +2,7 @@
 
 官网页面保留 2026-09-06 的历史叙述；当前系统状态以[公开状态页](../docs/agent-os/status.md)为准。
 
-官网源码纳入 Framework 仓库统一维护。当前内容基线为 2026-09-06，包含十个页面、已确认的透明白字 Logo、交互光影与宣传资料下载。完整软件首版仍在建设与验证。
+官网源码纳入 Framework 仓库统一维护。当前内容基线为 2026-09-06，包含十个页面、TALOS 环（A）反白标识、交互光影与宣传资料下载。完整软件首版仍在建设与验证。
 
 ## 页面与文件
 
@@ -13,7 +13,7 @@
 | `trial.html`、`system.html`、`story.html` | 体验、统一基础与发展故事 |
 | `proof.html`、`next.html`、`resources.html` | 进展、服务与资料下载 |
 | `src/` | 共用样式、Three.js 交互与静态降级逻辑 |
-| `public/brand/` | 当前主页使用的透明底白色字母 Logo，黄色 O 保留 |
+| `public/brand/` | 首页使用环（A）反白横版，其他页面使用反白图形。旧地址兼容返回新标，[2026 年 9 月原图](../history/brand-20260906/talos-logo-transparent-light-wordmark-20260906.png)留在历史目录 |
 | `public/downloads/` | 21 份资料 PDF、12 页演示稿 PPTX 及对应 PDF 与原始校验清单（完整 ZIP 改由 GitHub Release [`publicity-v1.1-review.1`](https://github.com/Hanhan758/talos-framework/releases/tag/publicity-v1.1-review.1) 分发） |
 | `public/fonts/`、`public/textures/`、`public/licenses/` | 字体、图像及深度图、第三方许可文本 |
 
