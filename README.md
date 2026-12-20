@@ -10,6 +10,9 @@
 
 **从自己的资料出发，与智能体持续协作。**
 
+> [!NOTE]
+> **统一对外门户**：外脑玩家 / Haaper 星链实验室统一对外门户现已收敛至 **[Haaper Starlink Portal](https://hanhan758.github.io/haaper-starlink-portal/)**（源码仓库：[`haaper-starlink-portal`](https://github.com/Hanhan758/haaper-starlink-portal)）。本仓库聚焦 **TALOS 公开框架规范、Agent OS 核心宣言（已完整合入 [`docs/agent-os/`](docs/agent-os/manifesto.md)）、基础模板与白皮书文稿**。
+
 TALOS 探索如何组织资料、目标与经验，让人和智能体在清楚的边界内协作，留下可核对、可接续的成果。用户选择自己的资料、模型和工具，并决定 AI 参与的范围。
 
 这个仓库汇集 TALOS 的公开框架、理念与系统介绍、基础模板和官网源码。Framework v0.5 文稿已发布，面向 Mac 的超级大脑资料库框架包已有公开测试版。独立 Agent OS 运行系统和 TALOS World 是后续规划，各部分的成熟度不同。
@@ -25,7 +28,8 @@ TALOS 探索如何组织资料、目标与经验，让人和智能体在清楚�
 | 名称与文化来源 | [TALOS 的名称](docs/agent-os/origins.md) |
 | 如何组织自己的资料 | [基础模板](template/minimal-talos/README.md) |
 | 给已有 Obsidian 库加工作台插件 | [TALOS for Obsidian](https://github.com/WAINAO-Haaper/talos-plugin)（macOS / Windows） |
-| 在 Mac 上试用超级大脑资料库测试包 | [TALOS 超级大脑测试包](https://github.com/Hanhan758/talos-superbrain-releases)（candidate.22 八插件测试版） |
+| 访问统一对外门户与产品矩阵 | [外脑玩家 · 星链实验室门户](https://hanhan758.github.io/haaper-starlink-portal/)（[`haaper-starlink-portal`](https://github.com/Hanhan758/haaper-starlink-portal)） |
+| 一行命令部署个人第二外脑全量包 | [TalosBrain](https://github.com/Hanhan758/talosbrain)（macOS / Windows / Linux 全量正式版；原 `talos-superbrain-releases` 已归档） |
 | 公开论文和历史版本 | [论文与版本](#论文与版本) |
 | 官网源码和本地预览 | [官网说明](website/README.md) |
 
