@@ -15,7 +15,7 @@
 
 TALOS 探索如何组织资料、目标与经验，让人和智能体在清楚的边界内协作，留下可核对、可接续的成果。用户选择自己的资料、模型和工具，并决定 AI 参与的范围。
 
-这个仓库汇集 TALOS 的公开框架、理念与系统介绍、基础模板和官网源码。Framework v0.5 文稿已发布，面向 Mac 的超级大脑资料库框架包已有公开测试版。独立 Agent OS 运行系统和 TALOS World 是后续规划，各部分的成熟度不同。
+这个仓库汇集 TALOS 的公开框架、理念与系统介绍、基础模板和官网源码。Framework v0.7 文稿已发布，将早期「个人上下文说明书」正式演进为**本地优先的个人认知与智能体协作系统**与四层协同栈；跨平台外脑部署包 `TalosBrain`、独立工具与内部运行模块按各自成熟度分阶段推进与验证。独立 Agent OS 运行系统和 TALOS World 是后续规划，各部分的成熟度不同。
 
 ## 从这里开始
 
@@ -30,16 +30,23 @@ TALOS 探索如何组织资料、目标与经验，让人和智能体在清楚�
 | 给已有 Obsidian 库加工作台插件 | [TALOS for Obsidian](https://github.com/WAINAO-Haaper/talos-plugin)（macOS / Windows） |
 | 访问统一对外门户与产品矩阵 | [外脑玩家 · 星链实验室门户](https://hanhan758.github.io/haaper-starlink-portal/)（[`haaper-starlink-portal`](https://github.com/Hanhan758/haaper-starlink-portal)） |
 | 一行命令部署个人第二外脑全量包 | [TalosBrain](https://github.com/Hanhan758/talosbrain)（macOS / Windows / Linux 全量正式版；原 `talos-superbrain-releases` 已归档） |
+| Apple Silicon Mac AI 资产与存储管家 | [TALOS Orbit](https://github.com/Hanhan758/talos-orbit)（SwiftUI + Rust 原生单二进制引擎） |
+| 零基础架构思维与工程总控开源课程 | [ArchPilot](https://github.com/Hanhan758/arch-pilot)（6 周路线 + `TALOS-Lite` 脱敏模型） |
 | 公开论文和历史版本 | [论文与版本](#论文与版本) |
 | 官网源码和本地预览 | [官网说明](website/README.md) |
 
-## 首版产品方向
+## 当前主线与四层协同栈
 
-当前工作重点是超级大脑资料库框架包。使用者可以从空白库开始，也可以把已有笔记接入新库。公开的 candidate.22 八插件测试包已用测试资料验证新建、接入和从 candidate.21 迁移。这个版本在 Mac 上双击启动器、在 Obsidian 里操作界面，以及新用户从安装到使用的完整流程仍待验证。见[当前状态](docs/agent-os/status.md)。
+围绕「既帮智能体接住个人历史上下文，又帮使用者守住认知边界与理解带宽」，当前生态按四层协同栈推进：
 
-控制底座的统一入口 v1 已在本机验证。Claude Code 和 Codex CLI 都能读到相同的项目焦点与下一步。另一项实测中，Codex CLI 提交进度提议，总控确认后，Claude Code 读到了更新。独立 Agent OS 运行系统仍处于规划阶段。
+- **记忆与知识层**：面向个人开箱即用的跨平台部署包已演进为 [TalosBrain](https://github.com/Hanhan758/talosbrain)（原 `candidate.22` 测试包分发仓已归档），配合 [TALOS Plugin](https://github.com/WAINAO-Haaper/talos-plugin) Obsidian 工作台与内部跨宿主 MCP 记忆底座 `Noos`。
+- **边界与控制层**：由 `TALOS System` 项目控制底座（跨 AI 统一入口提议闭环已在本机验证）与 `Horos`（知界 · 人机认知边界与盲区硬门禁）组成。
+- **多智能体协同调度层**：由筹备内测中的 `TALOS GEB`（集异璧 · 多模型双轮圆桌决策与隔离执行桌面）承接。
+- **理解带宽与运行环境层**：包含内部多模态理解舞台 `Olili`、公开架构总控课程 [ArchPilot](https://github.com/Hanhan758/arch-pilot)、Mac 原生 AI 资产与系统管家 [TALOS Orbit](https://github.com/Hanhan758/talos-orbit)、[Antigravity 桌面工作台](https://github.com/Hanhan758/talos-antigravity-workbench)及 [DSH 公开插件集](https://github.com/Hanhan758/talos-dsh-plugins)，并由 [Haaper 星链实验室](https://hanhan758.github.io/haaper-starlink-portal/) 组织社区实测共建。
 
-本仓库现有官网和宣传资料包含不同时期的说明；其中标注 2026 年 9 月的状态是当时的记录，当前进展以本仓库[状态页](docs/agent-os/status.md)及各组件实际发布说明为准。
+各部分的公开范围、验证证据（L1–L4）与当前限制分别说明，仓库中的架构文稿或示意图不代表所有内部模块均已合并进同一公开安装包。详细状态见[系统与应用关系](docs/agent-os/system-map.md)与[当前状态](docs/agent-os/status.md)。
+
+本仓库现有官网源码和历史快照包含不同时期的阶段说明；其中标注 2026 年 9 月的状态是当时的记录，当前进展以 [v0.7 框架文稿](whitepaper/TALOS_Manifesto_v0.7.md)、本仓库[状态页](docs/agent-os/status.md)及各组件实际发布说明为准。
 
 ## 统一基础与母版
 
@@ -47,19 +54,21 @@ TALOS 以资料、任务和协作规则为共同基础；资料库框架包以�
 
 ## 论文与版本
 
+- [Framework v0.7 中文正式版](whitepaper/TALOS_Manifesto_v0.7.md) · [English v0.7](whitepaper/TALOS_Manifesto_v0.7_EN.md) · [版本说明](RELEASE_NOTES_v0.7.md)
+- [v0.7 中文 PDF](whitepaper/TALOS_Manifesto_v0.7.pdf) · [English PDF](whitepaper/TALOS_Manifesto_v0.7_EN.pdf)
 - [Framework v0.6 中文正式版](whitepaper/TALOS_Manifesto_v0.6.md) · [English v0.6](whitepaper/TALOS_Manifesto_v0.6_EN.md) · [v0.6 架构图](assets/readme/talos-v0.6-architecture.png)
 - [Framework v0.5 中文正式版](whitepaper/TALOS_Manifesto_v0.5.md) · [English v0.5](whitepaper/TALOS_Manifesto_v0.5_EN.md) · [版本说明](RELEASE_NOTES_v0.5.md)
 - [v0.5 中文 PDF](whitepaper/TALOS_Manifesto_v0.5.pdf) · [English PDF](whitepaper/TALOS_Manifesto_v0.5_EN.pdf)
 - [v0.4 已发表论文](whitepaper/TALOS_Manifesto_v0.4.md) · [PDF](whitepaper/TALOS_Manifesto_v0.4.pdf) · [既有 DOI](https://doi.org/10.5281/zenodo.20567444)
 - [v0.3 英文论文](whitepaper/TALOS_Manifesto_v0.3_EN.md) · [GitHub Releases](https://github.com/Hanhan758/talos-framework/releases)
 
-已发表论文保留原文与版本；既有 DOI 对应其原发表记录，不作为 v0.5 或本次更新的新 DOI。论文及历史模板中的术语按其发表时间理解。
+已发表论文保留原文与版本；既有 DOI 对应 v0.4 原发表记录，不作为 v0.5、v0.6 或 v0.7 的新 DOI。论文及历史模板中的术语按其发表时间理解。
 
 ## 系统与仓库的关系
 
 [2026-09-10 Agent OS 公开版本快照](history/agent-os-2026-09-10/README.md)保留原文、图解、来源和校验清单。它是历史记录，其中的阶段描述不代表现在的产品状态。旧仓库的原始提交和文件仍可从 [talos-agent-os](https://github.com/Hanhan758/talos-agent-os) 查阅。
 
-[TALOS Dashboard](https://github.com/Hanhan758/talos-dashboard) 是已停止维护的早期交互探索，仓库已归档。Obsidian 插件的源码及实际可下载版本见独立的 [TALOS Plugin 仓库](https://github.com/WAINAO-Haaper/talos-plugin)；面向 macOS 的资料库部署测试包见 [TALOS 超级大脑分发仓库](https://github.com/Hanhan758/talos-superbrain-releases)。
+[TALOS Dashboard](https://github.com/Hanhan758/talos-dashboard)、[talos-superbrain-releases](https://github.com/Hanhan758/talos-superbrain-releases) 与 [talos-sovereign-dual-brain](https://github.com/Hanhan758/talos-sovereign-dual-brain) 均已完成历史使命并归档；当前跨平台个人外脑部署包见 [TalosBrain](https://github.com/Hanhan758/talosbrain)，Obsidian 插件源码及安装包见独立的 [TALOS Plugin 仓库](https://github.com/WAINAO-Haaper/talos-plugin)。
 
 ## 怎样评估进展
 
@@ -85,7 +94,7 @@ TALOS 以资料、任务和协作规则为共同基础；资料库框架包以�
 
 ## English
 
-TALOS explores a way to organize personal information, goals and experience for ongoing work with AI agents. Framework v0.5 is published; the knowledge workspace package and related interfaces remain under development and staged validation. The independent Agent OS runtime and TALOS World are future directions. See the [current status](docs/agent-os/status.md) for the scope and limits of each part.
+TALOS explores a local-first personal cognitive and agent collaboration system—aligning personal knowledge, cognitive boundaries, multi-agent orchestration, and comprehension bandwidth for ongoing work with AI. Framework v0.7 is published; public packages (`TalosBrain`, `TALOS Plugin`, `TALOS Orbit`, `ArchPilot`, etc.) and internal runtime modules advance on independent validation tracks. The independent Agent OS runtime and TALOS World remain future directions. See the [current status](docs/agent-os/status.md) and [system map](docs/agent-os/system-map.md) for the scope and limits of each part.
 
 Framework materials retain their existing [CC BY-SA 4.0 license](LICENSE). The [Agent OS historical snapshot](history/agent-os-2026-09-10/NOTICE.md) retains its original rights notice; third-party materials remain subject to their own terms.
 
